@@ -201,7 +201,7 @@ Conducts final verification, assigns confidence scores, and determines approval 
 ## 📈 Performance Metrics
 
 - **Processing Speed**: Average 30-60 seconds per prescription
-- **Accuracy Rate**: 95%+ prescription data extraction accuracy
+- **Accuracy Rate**: 95%+ verification accuracy
 - **Compliance Detection**: 98%+ regulatory compliance issue detection
 - **False Positive Rate**: <3% for critical alerts
 
